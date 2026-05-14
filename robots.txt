@@ -1,0 +1,10 @@
+# Zee Tea Company — robots.txt
+# https://www.zeeteacompany.com/
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+# Sitemap location
+Sitemap: https://www.zeeteacompany.com/sitemap.xml

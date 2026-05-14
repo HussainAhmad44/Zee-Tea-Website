@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.zeeteacompany.com/</loc>
+    <lastmod>2026-05-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.zeeteacompany.com/newproducts.png</image:loc>
+      <image:title>Zee Tea Company product range</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.zeeteacompany.com/premium.png</image:loc>
+      <image:title>Zee Tea Premium black tea</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.zeeteacompany.com/classic.png</image:loc>
+      <image:title>Zee Tea Classic green tea</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.zeeteacompany.com/economy.png</image:loc>
+      <image:title>Zee Tea Economy masala chai</image:title>
+    </image:image>
+  </url>
+</urlset>
